@@ -2,7 +2,7 @@
   "type": "ultimate-playbook-drill",
   "version": 1,
   "id": "cmwz5zvf1sg59",
-  "name": "LAdder (continuation)",
+  "name": "ladder (continuation)",
   "kind": "Drill",
   "summary": "It trains good timing of cuts and throws.\nThe idea is that neither cutter nor the disc is waiting on each other at the catch point",
   "disc": "pfo4wvk",
@@ -258,5 +258,5 @@
     }
   ],
   "createdAt": 1795795032781,
-  "updatedAt": 1795795047916
+  "updatedAt": 1795795081266
 }
